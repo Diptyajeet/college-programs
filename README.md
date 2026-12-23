@@ -6,6 +6,10 @@ B.Tech CSE programs for the MAKAUT syllabus, year by year, in **C**, **C++** and
 
 The same program has the same number and name in all three languages, so they are easy to compare.
 
+## Practice website
+
+**[Open the practice website](https://diptyajeet.github.io/college-programs/)**: read any program, write it yourself beside it, run it, and get marks out of 100 with remarks. It is made from the files in this repo ([how it works](website)).
+
 ## Folders
 
 ```
@@ -20,6 +24,7 @@ C/        CPP/        Python/        <- pick a language
     Language-Skills/
     Interview-DSA/
 tests/                   <- checks every program
+website/                 <- the practice website
 ```
 
 **Go to:** [1st Year](#1st-year) · [Basic DSA](#basic-dsa) · [Advanced DSA](#advanced-dsa) · [3rd Year](#3rd-year) · [4th Year](#4th-year) · [Extra: Language Skills](#language-skills) · [Extra: Interview DSA](#interview-dsa)

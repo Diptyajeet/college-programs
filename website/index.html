@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Programs: read, practice, get marks</title>
+<meta name="description" content="Read 300+ programs in C, C++ and Python, write them yourself, and get marks and remarks.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://godbolt.org https://wandbox.org">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c3272b' stroke-width='3'/%3E%3Cpath d='M10 17l4 4 8-10' fill='none' stroke='%23c3272b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" integrity="sha384-zaeBlB/vwYsDRSlFajnDd7OydJ0cWk+c2OWybl3eSUf6hW2EbhlCsQPqKr3gkznT" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button id="menu" class="icon" aria-label="Show the list of programs" aria-expanded="false">☰</button>
+  <strong class="brand">College Programs</strong>
+  <div class="segments" id="languages" role="group" aria-label="Language">
+    <button data-language="C">C</button><button data-language="CPP">C++</button><button data-language="Python">Python</button>
+  </div>
+  <p id="progress" class="progress"></p>
+  <button id="theme" class="icon" aria-label="Change between light and dark">◐</button>
+</header>
+
+<div class="page">
+  <nav id="sidebar" aria-label="Programs">
+    <input id="search" type="search" placeholder="Search programs" aria-label="Search programs">
+    <div id="list"></div>
+  </nav>
+
+  <main>
+    <div class="question">
+      <h1 id="title"></h1>
+      <p id="idea"></p>
+      <p id="time" class="time"></p>
+    </div>
+
+    <div class="segments switch" id="views" role="group" aria-label="View">
+      <button data-view="read">Read the code</button><button data-view="write">Write it yourself</button>
+    </div>
+
+    <div class="columns" id="columns">
+      <section class="pane read" aria-label="The program">
+        <div class="bar">
+          <div class="tabs" id="bookTabs">
+            <button data-tab="code">Code</button><button data-tab="output">Output</button>
+          </div>
+          <span class="note" id="lock">Read only</span>
+          <button id="hide" class="quiet">Hide the code</button>
+        </div>
+        <div class="body">
+          <div id="book" class="editor"></div>
+          <div id="expected" class="text" hidden></div>
+          <div id="hidden" class="hidden" hidden>
+            <p><b>The code is hidden.</b><br>Write it from memory. If you get 80 or more, you earn a star.</p>
+            <button id="show" class="quiet">Show the code</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pane write" aria-label="Your code">
+        <div class="bar">
+          <label class="start">Start with
+            <select id="starter">
+              <option value="">choose</option>
+              <option value="gaps">Easy: fill the missing lines</option>
+              <option value="functions">Medium: write the functions</option>
+              <option value="empty">Hard: empty page</option>
+            </select>
+          </label>
+          <span class="space"></span>
+          <button id="run" class="quiet" title="Ctrl + Enter">Run</button>
+          <button id="check" class="main">Check my code</button>
+        </div>
+        <div class="body"><div id="mine" class="editor"></div></div>
+        <div class="desk">
+          <div class="bar">
+            <div class="tabs" id="deskTabs">
+              <button data-tab="run">Input and output</button><button data-tab="report">Teacher's report</button>
+            </div>
+            <span id="status" class="note" role="status"></span>
+          </div>
+          <div class="scroll">
+            <div id="runTab">
+              <label id="inputBox">Input (what the user types)<textarea id="input" rows="2" spellcheck="false"></textarea></label>
+              <pre id="output" class="text">Press Run to see what your program prints.</pre>
+            </div>
+            <div id="reportTab" hidden></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer>Your code runs on <a href="https://godbolt.org" target="_blank" rel="noopener">Compiler Explorer</a>, a free online compiler, so do not type passwords or private data. Your code and marks are saved only in this browser.</footer>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js" integrity="sha384-ZYmwuq4n2gOcNxMSiJ6jyTj+BbIrilr7p6dlq6q5nmSWKmsH9UU4K1qqjycMkfmR" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/clike/clike.min.js" integrity="sha384-o9m634t2Hy35pPNKd9Xe16ntbSw11jCOuKPDrzQGXI8k87L2JZthaA3rwmJjnF7Z" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js" integrity="sha384-Xy+2exU6lBoT4OpUOtnQb+cUpn+nlJQEHvRobWVtwz6wIsw4oNoO7xyd/l8rYgMy" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js" integrity="sha384-69mJoUoPPF/C7qPs6lLjvXvrt6w225+rmxWqGO3a1glVjITdnnwPQOtG9FRTd2Ni" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js" integrity="sha384-LjCI3E8qhhxXZvu7+FCvqx9eZYSowFvuJ7z54KsgI/BDPGKEuysqCg/vYiKHvC4Y" crossorigin="anonymous"></script>
+<script src="programs.js"></script>
+<script src="runner.js"></script>
+<script src="teacher.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

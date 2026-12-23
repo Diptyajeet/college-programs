@@ -38,7 +38,9 @@ def transfer(sender, receiver, amount):
         print("  COMMIT")
     except (sqlite3.IntegrityError, ValueError) as error:
         db.execute("ROLLBACK")              # undo every step since BEGIN
-        print("  ROLLBACK:", error)
+        # IntegrityError = a rule of the table was broken, here CHECK
+        broken_rule = isinstance(error, sqlite3.IntegrityError)
+        print("  ROLLBACK:", "not enough money" if broken_rule else error)
     show("  Result")
 
 
@@ -66,7 +68,7 @@ Transfer 200 from Amit to Priya
 
 Transfer 900 from Amit to Priya
   After step 1: Amit 300, Priya 1400
-  ROLLBACK: CHECK constraint failed: balance >= 0
+  ROLLBACK: not enough money
   Result: Amit 300, Priya 500
 
 Transfer 100 from Amit to Nobody
