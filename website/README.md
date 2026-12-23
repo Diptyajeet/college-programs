@@ -21,6 +21,16 @@ Then open http://localhost:8000. You need gcc, g++ and Python for the first comm
 | `app.js`, `index.html`, `style.css` | The page |
 | `test_teacher.js` | Checks that every original program gets at least 95 marks |
 
+## Shortcuts
+
+| Keys | Job |
+|---|---|
+| Ctrl + K | Search programs and actions |
+| Ctrl + Enter | Run |
+| Ctrl + Shift + Enter | Check my code |
+| Ctrl + / | Comment or uncomment lines |
+| Tab | Take the suggestion |
+
 ## Marks
 
 | Part | Marks | What is checked |
