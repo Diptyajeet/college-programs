@@ -14,9 +14,12 @@ C/        CPP/        Python/        <- pick a language
     Advanced-DSA/
   3rd-Year/
   4th-Year/
+  Extra/                 <- not in the syllabus, but good to know
+    Language-Skills/
+    Interview-DSA/
 ```
 
-**Go to:** [1st Year](#1st-year) · [Basic DSA](#basic-dsa) · [Advanced DSA](#advanced-dsa) · [3rd Year](#3rd-year) · [4th Year](#4th-year)
+**Go to:** [1st Year](#1st-year) · [Basic DSA](#basic-dsa) · [Advanced DSA](#advanced-dsa) · [3rd Year](#3rd-year) · [4th Year](#4th-year) · [Extra: Language Skills](#language-skills) · [Extra: Interview DSA](#interview-dsa)
 
 ## Inside every file
 
@@ -154,9 +157,82 @@ Semester 7 and 8 electives (PEC-CS701E, PEC-CS702A, PEC-CS801B, PEC-CS801C)
 | 06 | Neural network: perceptron learns the AND gate | [C](C/4th-Year/06_perceptron.c) | [C++](CPP/4th-Year/06_perceptron.cpp) | [Python](Python/4th-Year/06_perceptron.py) |
 | 07 | NLP: minimum edit distance (spell checking) | [C](C/4th-Year/07_edit_distance.c) | [C++](CPP/4th-Year/07_edit_distance.cpp) | [Python](Python/4th-Year/07_edit_distance.py) |
 
+<a id="language-skills"></a>
+
+## Extra: Language Skills
+
+Not in the MAKAUT syllabus. These topics are different for each language, because each language has its own strengths.
+
+### C
+
+| No. | Topic | Code |
+|---|---|---|
+| 01 | Dynamic memory: malloc, realloc, free | [Open](C/Extra/Language-Skills/01_dynamic_memory.c) |
+| 02 | Bit manipulation | [Open](C/Extra/Language-Skills/02_bit_manipulation.c) |
+| 03 | Function pointers and qsort | [Open](C/Extra/Language-Skills/03_function_pointers.c) |
+| 04 | Command line arguments | [Open](C/Extra/Language-Skills/04_command_line.c) |
+| 05 | Macros and the preprocessor | [Open](C/Extra/Language-Skills/05_macros.c) |
+| 06 | enum, union and typedef | [Open](C/Extra/Language-Skills/06_enum_union_typedef.c) |
+| 07 | Scope and static variables | [Open](C/Extra/Language-Skills/07_static_and_scope.c) |
+| 08 | Binary files: fwrite, fread, fseek | [Open](C/Extra/Language-Skills/08_binary_files.c) |
+| 09 | Safe input and error checking | [Open](C/Extra/Language-Skills/09_safe_input.c) |
+| 10 | Common mistakes in C | [Open](C/Extra/Language-Skills/10_common_mistakes.c) |
+
+### C++
+
+| No. | Topic | Code |
+|---|---|---|
+| 01 | STL containers: vector, map, set and more | [Open](CPP/Extra/Language-Skills/01_stl_containers.cpp) |
+| 02 | STL algorithms and lambda functions | [Open](CPP/Extra/Language-Skills/02_stl_algorithms.cpp) |
+| 03 | Smart pointers and RAII | [Open](CPP/Extra/Language-Skills/03_smart_pointers.cpp) |
+| 04 | Copy and move | [Open](CPP/Extra/Language-Skills/04_move_semantics.cpp) |
+| 05 | Exception handling | [Open](CPP/Extra/Language-Skills/05_exceptions.cpp) |
+| 06 | Class templates | [Open](CPP/Extra/Language-Skills/06_class_templates.cpp) |
+| 07 | String streams | [Open](CPP/Extra/Language-Skills/07_string_streams.cpp) |
+| 08 | Diamond problem and virtual inheritance | [Open](CPP/Extra/Language-Skills/08_diamond_problem.cpp) |
+| 09 | Common mistakes in C++ | [Open](CPP/Extra/Language-Skills/09_common_mistakes.cpp) |
+
+### Python
+
+| No. | Topic | Code |
+|---|---|---|
+| 01 | List, tuple, set and dictionary | [Open](Python/Extra/Language-Skills/01_collections.py) |
+| 02 | Slicing and comprehensions | [Open](Python/Extra/Language-Skills/02_comprehensions.py) |
+| 03 | \*args, \*\*kwargs and lambda | [Open](Python/Extra/Language-Skills/03_args_and_lambda.py) |
+| 04 | Generators and yield | [Open](Python/Extra/Language-Skills/04_generators.py) |
+| 05 | Decorators | [Open](Python/Extra/Language-Skills/05_decorators.py) |
+| 06 | Exception handling | [Open](Python/Extra/Language-Skills/06_exceptions.py) |
+| 07 | Dataclasses and type hints | [Open](Python/Extra/Language-Skills/07_dataclasses.py) |
+| 08 | Useful modules: Counter, defaultdict, itertools | [Open](Python/Extra/Language-Skills/08_useful_modules.py) |
+| 09 | JSON and CSV files | [Open](Python/Extra/Language-Skills/09_json_and_csv.py) |
+| 10 | Unit testing | [Open](Python/Extra/Language-Skills/10_unit_testing.py) |
+| 11 | Common mistakes in Python | [Open](Python/Extra/Language-Skills/11_common_mistakes.py) |
+
+<a id="interview-dsa"></a>
+
+## Extra: Interview DSA
+
+Not in the MAKAUT syllabus as lab programs. These problem-solving patterns are common in placement tests and interviews.
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | Two pointers: pair with a given sum | [C](C/Extra/Interview-DSA/01_two_pointers.c) | [C++](CPP/Extra/Interview-DSA/01_two_pointers.cpp) | [Python](Python/Extra/Interview-DSA/01_two_pointers.py) |
+| 02 | Sliding window: longest substring without repeating letters | [C](C/Extra/Interview-DSA/02_longest_substring.c) | [C++](CPP/Extra/Interview-DSA/02_longest_substring.cpp) | [Python](Python/Extra/Interview-DSA/02_longest_substring.py) |
+| 03 | Prefix sum: fast range sum | [C](C/Extra/Interview-DSA/03_prefix_sum.c) | [C++](CPP/Extra/Interview-DSA/03_prefix_sum.cpp) | [Python](Python/Extra/Interview-DSA/03_prefix_sum.py) |
+| 04 | Maximum subarray sum (Kadane) | [C](C/Extra/Interview-DSA/04_kadane.c) | [C++](CPP/Extra/Interview-DSA/04_kadane.cpp) | [Python](Python/Extra/Interview-DSA/04_kadane.py) |
+| 05 | First and last position using binary search | [C](C/Extra/Interview-DSA/05_first_and_last.c) | [C++](CPP/Extra/Interview-DSA/05_first_and_last.cpp) | [Python](Python/Extra/Interview-DSA/05_first_and_last.py) |
+| 06 | Valid brackets using a stack | [C](C/Extra/Interview-DSA/06_valid_brackets.c) | [C++](CPP/Extra/Interview-DSA/06_valid_brackets.cpp) | [Python](Python/Extra/Interview-DSA/06_valid_brackets.py) |
+| 07 | Next greater element using a stack | [C](C/Extra/Interview-DSA/07_next_greater.c) | [C++](CPP/Extra/Interview-DSA/07_next_greater.cpp) | [Python](Python/Extra/Interview-DSA/07_next_greater.py) |
+| 08 | Detect a cycle in a linked list (Floyd) | [C](C/Extra/Interview-DSA/08_list_cycle.c) | [C++](CPP/Extra/Interview-DSA/08_list_cycle.cpp) | [Python](Python/Extra/Interview-DSA/08_list_cycle.py) |
+| 09 | Subsets and permutations (recursion) | [C](C/Extra/Interview-DSA/09_subsets_permutations.c) | [C++](CPP/Extra/Interview-DSA/09_subsets_permutations.cpp) | [Python](Python/Extra/Interview-DSA/09_subsets_permutations.py) |
+| 10 | Coin change: fewest coins (DP) | [C](C/Extra/Interview-DSA/10_coin_change.c) | [C++](CPP/Extra/Interview-DSA/10_coin_change.cpp) | [Python](Python/Extra/Interview-DSA/10_coin_change.py) |
+| 11 | Longest common subsequence (DP) | [C](C/Extra/Interview-DSA/11_common_subsequence.c) | [C++](CPP/Extra/Interview-DSA/11_common_subsequence.cpp) | [Python](Python/Extra/Interview-DSA/11_common_subsequence.py) |
+| 12 | Trie (prefix tree) | [C](C/Extra/Interview-DSA/12_trie.c) | [C++](CPP/Extra/Interview-DSA/12_trie.cpp) | [Python](Python/Extra/Interview-DSA/12_trie.py) |
+| 13 | Number of islands (DFS on a grid) | [C](C/Extra/Interview-DSA/13_number_of_islands.c) | [C++](CPP/Extra/Interview-DSA/13_number_of_islands.cpp) | [Python](Python/Extra/Interview-DSA/13_number_of_islands.py) |
+
 ## About the syllabus
 
-Topics follow the MAKAUT B.Tech CSE syllabus (from session 2018-19). Newer batches may have different subject codes, so check yours on the MAKAUT website.
+The four year folders follow the MAKAUT B.Tech CSE syllabus (from session 2018-19). Newer batches may have different subject codes, so check yours on the MAKAUT website.
 
 Not included: shell scripting and Linux process programs (`fork`, signals), Java and R programs, and hardware labs.
 
