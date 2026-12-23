@@ -20,3 +20,7 @@ jobs:
           python-version: "3.13"
       - name: Compile, run and compare with the OUTPUT blocks
         run: python tests/run_tests.py --sanitize
+      - name: Check the teacher of the practice website
+        run: |
+          python website/build.py
+          node website/test_teacher.js
