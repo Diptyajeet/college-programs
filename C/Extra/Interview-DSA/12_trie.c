@@ -38,6 +38,16 @@ struct Node *walk(struct Node *root, const char *text)
     return root;
 }
 
+// Free all children first, then the node itself
+void free_trie(struct Node *root)
+{
+    if (root == NULL)
+        return;
+    for (int i = 0; i < 26; i++)
+        free_trie(root->child[i]);
+    free(root);
+}
+
 int main()
 {
     struct Node *root = new_node();
@@ -53,6 +63,7 @@ int main()
         printf("%s: word = %s, prefix = %s\n", tests[i],
                p != NULL && p->is_word ? "Yes" : "No", p != NULL ? "Yes" : "No");
     }
+    free_trie(root);                // give the memory back
     return 0;
 }
 

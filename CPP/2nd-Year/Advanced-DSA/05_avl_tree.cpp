@@ -79,6 +79,15 @@ void preorder(Node *root)
     preorder(root->right);
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(Node *root)
+{
+    if (!root) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    delete root;
+}
+
 int main()
 {
     Node *root = nullptr;
@@ -89,6 +98,7 @@ int main()
     preorder(root);
     cout << "\nRoot = " << root->data << ", Height = " << root->height << endl;
     cout << "(A normal BST would have height 5)" << endl;
+    free_tree(root);                // give the memory back
     return 0;
 }
 

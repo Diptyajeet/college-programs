@@ -18,6 +18,12 @@ class CircularList
     Node *last = nullptr;           // last->next is always the first node
 
 public:
+    ~CircularList()                 // destructor: frees all nodes at the end
+    {
+        while (last != nullptr)     // there is no nullptr at the end of a circle,
+            delete_first();         // so delete until the list is empty
+    }
+
     void insert_end(int data)
     {
         Node *node = new Node{data, nullptr};

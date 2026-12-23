@@ -51,7 +51,7 @@ Node *insert(Node *root, int data)
 
 Node *leftmost(Node *p)
 {
-    while (p->left)
+    while (p && p->left)            // p is empty only for an empty tree
         p = p->left;
     return p;
 }
@@ -69,6 +69,16 @@ void inorder(Node *root)
     cout << endl;
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(Node *root)
+{
+    if (!root) return;
+    free_tree(root->left);
+    if (!root->is_thread)           // a thread is not a child: do not follow it
+        free_tree(root->right);
+    delete root;
+}
+
 int main()
 {
     Node *root = nullptr;
@@ -76,6 +86,7 @@ int main()
         root = insert(root, x);
     cout << "Inorder using threads: ";
     inorder(root);
+    free_tree(root);                // give the memory back
     return 0;
 }
 

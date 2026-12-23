@@ -9,12 +9,14 @@
 
 int main(int argc, char *argv[])
 {
+    // Declared here, because argv may point to it until the program ends
+    char *sample[] = {"app", "10", "20", "30"};
+
     // argv[0] is the program itself, so real arguments start from 1
     if (argc < 2)
     {
         printf("No numbers given. Try: ./app 10 20 30\n");
         printf("Using sample values 10 20 30\n");
-        char *sample[] = {"app", "10", "20", "30"};
         argc = 4;
         argv = sample;
     }

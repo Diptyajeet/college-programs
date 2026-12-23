@@ -81,6 +81,16 @@ void display(const char *message)
     printf("NULL\n");
 }
 
+void free_list()
+{
+    while (head != NULL)
+    {
+        struct Node *next = head->next;     // save it before free
+        free(head);
+        head = next;
+    }
+}
+
 int main()
 {
     insert_end(20);
@@ -92,6 +102,7 @@ int main()
     display("Delete 30:");
     reverse();
     display("Reversed:");
+    free_list();                    // give the memory back
     return 0;
 }
 

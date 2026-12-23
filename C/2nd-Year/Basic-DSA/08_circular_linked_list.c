@@ -57,6 +57,12 @@ void display()
     printf("(back to %d)\n", p->data);
 }
 
+void free_list()
+{
+    while (last != NULL)            // there is no NULL at the end of a circle,
+        delete_first();             // so delete until the list is empty
+}
+
 int main()
 {
     insert_end(10);
@@ -66,6 +72,7 @@ int main()
     printf("Delete the first node\n");
     delete_first();
     display();
+    free_list();                    // give the memory back
     return 0;
 }
 

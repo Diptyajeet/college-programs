@@ -35,7 +35,7 @@ def insert(root, data):
 
 
 def leftmost(p):
-    while p.left:
+    while p and p.left:             # p is None only for an empty tree
         p = p.left
     return p
 
