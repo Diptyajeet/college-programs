@@ -1,0 +1,7 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+
+# Python cache
+__pycache__/

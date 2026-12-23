@@ -1,0 +1,163 @@
+# College Programs
+
+B.Tech CSE programs for the MAKAUT syllabus, year by year, in **C**, **C++** and **Python**.
+
+The same program has the same number and name in all three languages, so they are easy to compare.
+
+## Folders
+
+```
+C/        CPP/        Python/        <- pick a language
+  1st-Year/
+  2nd-Year/
+    Basic-DSA/
+    Advanced-DSA/
+  3rd-Year/
+  4th-Year/
+```
+
+**Go to:** [1st Year](#1st-year) · [Basic DSA](#basic-dsa) · [Advanced DSA](#advanced-dsa) · [3rd Year](#3rd-year) · [4th Year](#4th-year)
+
+## Inside every file
+
+1. **Top:** what the program does, the main idea and the time complexity
+2. **Middle:** the code, with simple comments
+3. **Bottom:** the real output
+
+## How to run
+
+Open a terminal in the folder of the program.
+
+| Language | Command (Windows PowerShell) |
+|---|---|
+| C | `gcc -std=c99 03_stack.c -o app -lm; ./app` |
+| C++ | `g++ -std=c++11 03_stack.cpp -o app; ./app` |
+| Python | `python 03_stack.py` |
+
+On Linux or Mac, use `python3` instead of `python`.
+
+<a id="1st-year"></a>
+
+## 1st Year: Programming Basics
+
+Semester 2, Programming for Problem Solving (ES-CS291)
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | First steps: print, expressions, remainder | [C](C/1st-Year/01_basics.c) | [C++](CPP/1st-Year/01_basics.cpp) | [Python](Python/1st-Year/01_basics.py) |
+| 02 | Area of rectangle and circle, volume of cylinder | [C](C/1st-Year/02_area_and_volume.c) | [C++](CPP/1st-Year/02_area_and_volume.cpp) | [Python](Python/1st-Year/02_area_and_volume.py) |
+| 03 | Simple interest | [C](C/1st-Year/03_simple_interest.c) | [C++](CPP/1st-Year/03_simple_interest.cpp) | [Python](Python/1st-Year/03_simple_interest.py) |
+| 04 | Celsius to Fahrenheit | [C](C/1st-Year/04_celsius_to_fahrenheit.c) | [C++](CPP/1st-Year/04_celsius_to_fahrenheit.cpp) | [Python](Python/1st-Year/04_celsius_to_fahrenheit.py) |
+| 05 | Pass or fail, and grade | [C](C/1st-Year/05_pass_fail_and_grade.c) | [C++](CPP/1st-Year/05_pass_fail_and_grade.cpp) | [Python](Python/1st-Year/05_pass_fail_and_grade.py) |
+| 06 | Income tax using slabs | [C](C/1st-Year/06_income_tax.c) | [C++](CPP/1st-Year/06_income_tax.cpp) | [Python](Python/1st-Year/06_income_tax.py) |
+| 07 | Leap year check | [C](C/1st-Year/07_leap_year.c) | [C++](CPP/1st-Year/07_leap_year.cpp) | [Python](Python/1st-Year/07_leap_year.py) |
+| 08 | Uppercase, lowercase or neither | [C](C/1st-Year/08_character_case.c) | [C++](CPP/1st-Year/08_character_case.cpp) | [Python](Python/1st-Year/08_character_case.py) |
+| 09 | Greatest of four numbers | [C](C/1st-Year/09_greatest_of_four.c) | [C++](CPP/1st-Year/09_greatest_of_four.cpp) | [Python](Python/1st-Year/09_greatest_of_four.py) |
+| 10 | Multiplication table: forward, reverse and sum | [C](C/1st-Year/10_multiplication_table.c) | [C++](CPP/1st-Year/10_multiplication_table.cpp) | [Python](Python/1st-Year/10_multiplication_table.py) |
+| 11 | Sum and factorial using three kinds of loops | [C](C/1st-Year/11_sum_and_factorial.c) | [C++](CPP/1st-Year/11_sum_and_factorial.cpp) | [Python](Python/1st-Year/11_sum_and_factorial.py) |
+| 12 | Prime number check | [C](C/1st-Year/12_prime_check.c) | [C++](CPP/1st-Year/12_prime_check.cpp) | [Python](Python/1st-Year/12_prime_check.py) |
+| 13 | Star patterns | [C](C/1st-Year/13_star_patterns.c) | [C++](CPP/1st-Year/13_star_patterns.cpp) | [Python](Python/1st-Year/13_star_patterns.py) |
+| 14 | Functions and recursion | [C](C/1st-Year/14_functions_and_recursion.c) | [C++](CPP/1st-Year/14_functions_and_recursion.cpp) | [Python](Python/1st-Year/14_functions_and_recursion.py) |
+| 15 | Pointers and passing values to functions | [C](C/1st-Year/15_pointers.c) | [C++](CPP/1st-Year/15_pointers.cpp) | [Python](Python/1st-Year/15_pointers.py) |
+| 16 | Arrays: sum, largest, search and bubble sort | [C](C/1st-Year/16_arrays.c) | [C++](CPP/1st-Year/16_arrays.cpp) | [Python](Python/1st-Year/16_arrays.py) |
+| 17 | Matrix addition, multiplication and transpose | [C](C/1st-Year/17_matrix.c) | [C++](CPP/1st-Year/17_matrix.cpp) | [Python](Python/1st-Year/17_matrix.py) |
+| 18 | String length, reverse, palindrome and vowels | [C](C/1st-Year/18_strings.c) | [C++](CPP/1st-Year/18_strings.cpp) | [Python](Python/1st-Year/18_strings.py) |
+| 19 | Root finding, differentiation and integration | [C](C/1st-Year/19_numerical_methods.c) | [C++](CPP/1st-Year/19_numerical_methods.cpp) | [Python](Python/1st-Year/19_numerical_methods.py) |
+| 20 | Student records | [C](C/1st-Year/20_structures.c) | [C++](CPP/1st-Year/20_structures.cpp) | [Python](Python/1st-Year/20_structures.py) |
+| 21 | Write to a file and read it back | [C](C/1st-Year/21_file_handling.c) | [C++](CPP/1st-Year/21_file_handling.cpp) | [Python](Python/1st-Year/21_file_handling.py) |
+
+<a id="basic-dsa"></a>
+
+## 2nd Year: Basic DSA
+
+Semester 3, Data Structure & Algorithms (PCC-CS391)
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | Array insert, delete and traverse | [C](C/2nd-Year/Basic-DSA/01_array_operations.c) | [C++](CPP/2nd-Year/Basic-DSA/01_array_operations.cpp) | [Python](Python/2nd-Year/Basic-DSA/01_array_operations.py) |
+| 02 | Linear search and binary search | [C](C/2nd-Year/Basic-DSA/02_searching.c) | [C++](CPP/2nd-Year/Basic-DSA/02_searching.cpp) | [Python](Python/2nd-Year/Basic-DSA/02_searching.py) |
+| 03 | Stack using an array | [C](C/2nd-Year/Basic-DSA/03_stack.c) | [C++](CPP/2nd-Year/Basic-DSA/03_stack.cpp) | [Python](Python/2nd-Year/Basic-DSA/03_stack.py) |
+| 04 | Circular queue using an array | [C](C/2nd-Year/Basic-DSA/04_circular_queue.c) | [C++](CPP/2nd-Year/Basic-DSA/04_circular_queue.cpp) | [Python](Python/2nd-Year/Basic-DSA/04_circular_queue.py) |
+| 05 | Infix to postfix, then evaluate | [C](C/2nd-Year/Basic-DSA/05_infix_to_postfix.c) | [C++](CPP/2nd-Year/Basic-DSA/05_infix_to_postfix.cpp) | [Python](Python/2nd-Year/Basic-DSA/05_infix_to_postfix.py) |
+| 06 | Singly linked list: insert, delete, reverse | [C](C/2nd-Year/Basic-DSA/06_linked_list.c) | [C++](CPP/2nd-Year/Basic-DSA/06_linked_list.cpp) | [Python](Python/2nd-Year/Basic-DSA/06_linked_list.py) |
+| 07 | Doubly linked list | [C](C/2nd-Year/Basic-DSA/07_doubly_linked_list.c) | [C++](CPP/2nd-Year/Basic-DSA/07_doubly_linked_list.cpp) | [Python](Python/2nd-Year/Basic-DSA/07_doubly_linked_list.py) |
+| 08 | Circular linked list | [C](C/2nd-Year/Basic-DSA/08_circular_linked_list.c) | [C++](CPP/2nd-Year/Basic-DSA/08_circular_linked_list.cpp) | [Python](Python/2nd-Year/Basic-DSA/08_circular_linked_list.py) |
+| 09 | Stack and queue using linked lists | [C](C/2nd-Year/Basic-DSA/09_linked_stack_queue.c) | [C++](CPP/2nd-Year/Basic-DSA/09_linked_stack_queue.cpp) | [Python](Python/2nd-Year/Basic-DSA/09_linked_stack_queue.py) |
+| 10 | Polynomial addition and multiplication | [C](C/2nd-Year/Basic-DSA/10_polynomial.c) | [C++](CPP/2nd-Year/Basic-DSA/10_polynomial.cpp) | [Python](Python/2nd-Year/Basic-DSA/10_polynomial.py) |
+| 11 | Bubble, selection and insertion sort | [C](C/2nd-Year/Basic-DSA/11_simple_sorting.c) | [C++](CPP/2nd-Year/Basic-DSA/11_simple_sorting.cpp) | [Python](Python/2nd-Year/Basic-DSA/11_simple_sorting.py) |
+| 12 | Tree traversal: recursive and non-recursive | [C](C/2nd-Year/Basic-DSA/12_binary_tree_traversal.c) | [C++](CPP/2nd-Year/Basic-DSA/12_binary_tree_traversal.cpp) | [Python](Python/2nd-Year/Basic-DSA/12_binary_tree_traversal.py) |
+| 13 | Binary search tree: insert, search, delete | [C](C/2nd-Year/Basic-DSA/13_binary_search_tree.c) | [C++](CPP/2nd-Year/Basic-DSA/13_binary_search_tree.cpp) | [Python](Python/2nd-Year/Basic-DSA/13_binary_search_tree.py) |
+| 14 | Hash table with linear probing | [C](C/2nd-Year/Basic-DSA/14_hash_table.c) | [C++](CPP/2nd-Year/Basic-DSA/14_hash_table.cpp) | [Python](Python/2nd-Year/Basic-DSA/14_hash_table.py) |
+
+<a id="advanced-dsa"></a>
+
+## 2nd Year: Advanced DSA
+
+Semester 3 and 4, mainly Design & Analysis of Algorithms (PCC-CS494)
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | Merge sort | [C](C/2nd-Year/Advanced-DSA/01_merge_sort.c) | [C++](CPP/2nd-Year/Advanced-DSA/01_merge_sort.cpp) | [Python](Python/2nd-Year/Advanced-DSA/01_merge_sort.py) |
+| 02 | Quick sort | [C](C/2nd-Year/Advanced-DSA/02_quick_sort.c) | [C++](CPP/2nd-Year/Advanced-DSA/02_quick_sort.cpp) | [Python](Python/2nd-Year/Advanced-DSA/02_quick_sort.py) |
+| 03 | Heap sort | [C](C/2nd-Year/Advanced-DSA/03_heap_sort.c) | [C++](CPP/2nd-Year/Advanced-DSA/03_heap_sort.cpp) | [Python](Python/2nd-Year/Advanced-DSA/03_heap_sort.py) |
+| 04 | Minimum and maximum by divide and conquer | [C](C/2nd-Year/Advanced-DSA/04_min_max.c) | [C++](CPP/2nd-Year/Advanced-DSA/04_min_max.cpp) | [Python](Python/2nd-Year/Advanced-DSA/04_min_max.py) |
+| 05 | AVL tree (self-balancing BST) | [C](C/2nd-Year/Advanced-DSA/05_avl_tree.c) | [C++](CPP/2nd-Year/Advanced-DSA/05_avl_tree.cpp) | [Python](Python/2nd-Year/Advanced-DSA/05_avl_tree.py) |
+| 06 | Threaded binary tree | [C](C/2nd-Year/Advanced-DSA/06_threaded_binary_tree.c) | [C++](CPP/2nd-Year/Advanced-DSA/06_threaded_binary_tree.cpp) | [Python](Python/2nd-Year/Advanced-DSA/06_threaded_binary_tree.py) |
+| 07 | Graph traversal: BFS and DFS | [C](C/2nd-Year/Advanced-DSA/07_bfs_dfs.c) | [C++](CPP/2nd-Year/Advanced-DSA/07_bfs_dfs.cpp) | [Python](Python/2nd-Year/Advanced-DSA/07_bfs_dfs.py) |
+| 08 | Dijkstra shortest path | [C](C/2nd-Year/Advanced-DSA/08_dijkstra.c) | [C++](CPP/2nd-Year/Advanced-DSA/08_dijkstra.cpp) | [Python](Python/2nd-Year/Advanced-DSA/08_dijkstra.py) |
+| 09 | Bellman-Ford shortest path | [C](C/2nd-Year/Advanced-DSA/09_bellman_ford.c) | [C++](CPP/2nd-Year/Advanced-DSA/09_bellman_ford.cpp) | [Python](Python/2nd-Year/Advanced-DSA/09_bellman_ford.py) |
+| 10 | Floyd-Warshall all-pairs shortest path | [C](C/2nd-Year/Advanced-DSA/10_floyd_warshall.c) | [C++](CPP/2nd-Year/Advanced-DSA/10_floyd_warshall.cpp) | [Python](Python/2nd-Year/Advanced-DSA/10_floyd_warshall.py) |
+| 11 | Minimum spanning tree: Prim and Kruskal | [C](C/2nd-Year/Advanced-DSA/11_minimum_spanning_tree.c) | [C++](CPP/2nd-Year/Advanced-DSA/11_minimum_spanning_tree.cpp) | [Python](Python/2nd-Year/Advanced-DSA/11_minimum_spanning_tree.py) |
+| 12 | Knapsack: fractional (greedy) and 0/1 (DP) | [C](C/2nd-Year/Advanced-DSA/12_knapsack.c) | [C++](CPP/2nd-Year/Advanced-DSA/12_knapsack.cpp) | [Python](Python/2nd-Year/Advanced-DSA/12_knapsack.py) |
+| 13 | Job sequencing with deadlines | [C](C/2nd-Year/Advanced-DSA/13_job_sequencing.c) | [C++](CPP/2nd-Year/Advanced-DSA/13_job_sequencing.cpp) | [Python](Python/2nd-Year/Advanced-DSA/13_job_sequencing.py) |
+| 14 | Matrix chain multiplication | [C](C/2nd-Year/Advanced-DSA/14_matrix_chain.c) | [C++](CPP/2nd-Year/Advanced-DSA/14_matrix_chain.cpp) | [Python](Python/2nd-Year/Advanced-DSA/14_matrix_chain.py) |
+| 15 | Travelling salesman problem | [C](C/2nd-Year/Advanced-DSA/15_travelling_salesman.c) | [C++](CPP/2nd-Year/Advanced-DSA/15_travelling_salesman.cpp) | [Python](Python/2nd-Year/Advanced-DSA/15_travelling_salesman.py) |
+| 16 | 8 Queens problem (backtracking) | [C](C/2nd-Year/Advanced-DSA/16_n_queens.c) | [C++](CPP/2nd-Year/Advanced-DSA/16_n_queens.cpp) | [Python](Python/2nd-Year/Advanced-DSA/16_n_queens.py) |
+| 17 | Graph coloring (backtracking) | [C](C/2nd-Year/Advanced-DSA/17_graph_coloring.c) | [C++](CPP/2nd-Year/Advanced-DSA/17_graph_coloring.cpp) | [Python](Python/2nd-Year/Advanced-DSA/17_graph_coloring.py) |
+| 18 | Hamiltonian cycle (backtracking) | [C](C/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.c) | [C++](CPP/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.cpp) | [Python](Python/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.py) |
+| 19 | 15 puzzle (branch and bound) | [C](C/2nd-Year/Advanced-DSA/19_fifteen_puzzle.c) | [C++](CPP/2nd-Year/Advanced-DSA/19_fifteen_puzzle.cpp) | [Python](Python/2nd-Year/Advanced-DSA/19_fifteen_puzzle.py) |
+
+<a id="3rd-year"></a>
+
+## 3rd Year: OS, Networks, Compiler, OOP, DBMS
+
+Semester 5 and 6 (PCC-CS501, CS592, CS593, CS691, CS692)
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | OS: FCFS and SJF scheduling | [C](C/3rd-Year/01_cpu_scheduling.c) | [C++](CPP/3rd-Year/01_cpu_scheduling.cpp) | [Python](Python/3rd-Year/01_cpu_scheduling.py) |
+| 02 | OS: Round Robin scheduling | [C](C/3rd-Year/02_round_robin.c) | [C++](CPP/3rd-Year/02_round_robin.cpp) | [Python](Python/3rd-Year/02_round_robin.py) |
+| 03 | OS: Banker's algorithm (deadlock avoidance) | [C](C/3rd-Year/03_bankers_algorithm.c) | [C++](CPP/3rd-Year/03_bankers_algorithm.cpp) | [Python](Python/3rd-Year/03_bankers_algorithm.py) |
+| 04 | OS: FIFO and LRU page replacement | [C](C/3rd-Year/04_page_replacement.c) | [C++](CPP/3rd-Year/04_page_replacement.cpp) | [Python](Python/3rd-Year/04_page_replacement.py) |
+| 05 | Compiler: simple lexical analyzer | [C](C/3rd-Year/05_lexical_analyzer.c) | [C++](CPP/3rd-Year/05_lexical_analyzer.cpp) | [Python](Python/3rd-Year/05_lexical_analyzer.py) |
+| 06 | Networks: CRC error detection | [C](C/3rd-Year/06_crc.c) | [C++](CPP/3rd-Year/06_crc.cpp) | [Python](Python/3rd-Year/06_crc.py) |
+| 07 | Networks: Go-Back-N sliding window | [C](C/3rd-Year/07_sliding_window.c) | [C++](CPP/3rd-Year/07_sliding_window.cpp) | [Python](Python/3rd-Year/07_sliding_window.py) |
+| 08 | Networks: subnet calculator | [C](C/3rd-Year/08_subnet_calculator.c) | [C++](CPP/3rd-Year/08_subnet_calculator.cpp) | [Python](Python/3rd-Year/08_subnet_calculator.py) |
+| 09 | OOP: class, constructor, inheritance, overriding | - | [C++](CPP/3rd-Year/09_oop.cpp) | [Python](Python/3rd-Year/09_oop.py) |
+| 10 | DBMS: SQL with SQLite | - | - | [Python](Python/3rd-Year/10_sql_database.py) |
+| 11 | Networks: TCP client and multithreaded server | - | - | [Python](Python/3rd-Year/11_tcp_socket.py) |
+| 12 | OS: producer-consumer with threads and semaphores | - | - | [Python](Python/3rd-Year/12_threads_and_semaphore.py) |
+
+<a id="4th-year"></a>
+
+## 4th Year: Machine Learning, Cryptography, NLP
+
+Semester 7 and 8 electives (PEC-CS701E, PEC-CS702A, PEC-CS801B, PEC-CS801C)
+
+| No. | Program | C | C++ | Python |
+|---|---|---|---|---|
+| 01 | Cryptography: substitution and transposition | [C](C/4th-Year/01_caesar_and_rail_fence.c) | [C++](CPP/4th-Year/01_caesar_and_rail_fence.cpp) | [Python](Python/4th-Year/01_caesar_and_rail_fence.py) |
+| 02 | Cryptography: RSA | [C](C/4th-Year/02_rsa.c) | [C++](CPP/4th-Year/02_rsa.cpp) | [Python](Python/4th-Year/02_rsa.py) |
+| 03 | ML: linear regression | [C](C/4th-Year/03_linear_regression.c) | [C++](CPP/4th-Year/03_linear_regression.cpp) | [Python](Python/4th-Year/03_linear_regression.py) |
+| 04 | ML: K-nearest neighbours | [C](C/4th-Year/04_knn.c) | [C++](CPP/4th-Year/04_knn.cpp) | [Python](Python/4th-Year/04_knn.py) |
+| 05 | ML: K-means clustering | [C](C/4th-Year/05_kmeans.c) | [C++](CPP/4th-Year/05_kmeans.cpp) | [Python](Python/4th-Year/05_kmeans.py) |
+| 06 | Neural network: perceptron learns the AND gate | [C](C/4th-Year/06_perceptron.c) | [C++](CPP/4th-Year/06_perceptron.cpp) | [Python](Python/4th-Year/06_perceptron.py) |
+| 07 | NLP: minimum edit distance (spell checking) | [C](C/4th-Year/07_edit_distance.c) | [C++](CPP/4th-Year/07_edit_distance.cpp) | [Python](Python/4th-Year/07_edit_distance.py) |
+
+## About the syllabus
+
+Topics follow the MAKAUT B.Tech CSE syllabus (from session 2018-19). Newer batches may have different subject codes, so check yours on the MAKAUT website.
+
+Not included: shell scripting and Linux process programs (`fork`, signals), Java and R programs, and hardware labs.
+
+`Old-C-Code` has the original practice files. Their programs are now cleaned up in `C/1st-Year`.
