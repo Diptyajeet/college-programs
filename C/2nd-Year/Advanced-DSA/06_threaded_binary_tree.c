@@ -55,6 +55,8 @@ struct Node *insert(struct Node *root, int data)
 void inorder(struct Node *root)
 {
     struct Node *p = root;
+    if (p == NULL)
+        return;                     // empty tree
     while (p->left != NULL)         // start at the smallest node
         p = p->left;
 
@@ -73,6 +75,16 @@ void inorder(struct Node *root)
     printf("\n");
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(struct Node *root)
+{
+    if (root == NULL) return;
+    free_tree(root->left);
+    if (!root->is_thread)           // a thread is not a child: do not follow it
+        free_tree(root->right);
+    free(root);
+}
+
 int main()
 {
     int values[] = {20, 10, 30, 5, 15, 25};
@@ -81,6 +93,7 @@ int main()
         root = insert(root, values[i]);
     printf("Inorder using threads: ");
     inorder(root);
+    free_tree(root);                // give the memory back
     return 0;
 }
 

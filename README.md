@@ -1,5 +1,7 @@
 # College Programs
 
+[![Tests](https://github.com/Diptyajeet/college-programs/actions/workflows/tests.yml/badge.svg)](https://github.com/Diptyajeet/college-programs/actions/workflows/tests.yml)
+
 B.Tech CSE programs for the MAKAUT syllabus, year by year, in **C**, **C++** and **Python**.
 
 The same program has the same number and name in all three languages, so they are easy to compare.
@@ -17,6 +19,7 @@ C/        CPP/        Python/        <- pick a language
   Extra/                 <- not in the syllabus, but good to know
     Language-Skills/
     Interview-DSA/
+tests/                   <- checks every program
 ```
 
 **Go to:** [1st Year](#1st-year) · [Basic DSA](#basic-dsa) · [Advanced DSA](#advanced-dsa) · [3rd Year](#3rd-year) · [4th Year](#4th-year) · [Extra: Language Skills](#language-skills) · [Extra: Interview DSA](#interview-dsa)
@@ -38,6 +41,16 @@ Open a terminal in the folder of the program.
 | Python | `python 03_stack.py` |
 
 On Linux or Mac, use `python3` instead of `python`.
+
+## Tests
+
+```
+python tests/run_tests.py
+```
+
+This compiles every C and C++ program with warnings on, runs all programs in the three languages, and compares the result with the output written in each file. It also runs [edge case tests](tests/edge_cases): empty lists, single elements, duplicates and more.
+
+GitHub Actions runs the same checks on every push to `main` and every pull request, and also looks for memory errors and leaks with `--sanitize`.
 
 <a id="1st-year"></a>
 
@@ -119,6 +132,7 @@ Semester 3 and 4, mainly Design & Analysis of Algorithms (PCC-CS494)
 | 17 | Graph coloring (backtracking) | [C](C/2nd-Year/Advanced-DSA/17_graph_coloring.c) | [C++](CPP/2nd-Year/Advanced-DSA/17_graph_coloring.cpp) | [Python](Python/2nd-Year/Advanced-DSA/17_graph_coloring.py) |
 | 18 | Hamiltonian cycle (backtracking) | [C](C/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.c) | [C++](CPP/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.cpp) | [Python](Python/2nd-Year/Advanced-DSA/18_hamiltonian_cycle.py) |
 | 19 | 15 puzzle (branch and bound) | [C](C/2nd-Year/Advanced-DSA/19_fifteen_puzzle.c) | [C++](CPP/2nd-Year/Advanced-DSA/19_fifteen_puzzle.cpp) | [Python](Python/2nd-Year/Advanced-DSA/19_fifteen_puzzle.py) |
+| 20 | Topological sort (Kahn) | [C](C/2nd-Year/Advanced-DSA/20_topological_sort.c) | [C++](CPP/2nd-Year/Advanced-DSA/20_topological_sort.cpp) | [Python](Python/2nd-Year/Advanced-DSA/20_topological_sort.py) |
 
 <a id="3rd-year"></a>
 
@@ -140,6 +154,11 @@ Semester 5 and 6 (PCC-CS501, CS592, CS593, CS691, CS692)
 | 10 | DBMS: SQL with SQLite | - | - | [Python](Python/3rd-Year/10_sql_database.py) |
 | 11 | Networks: TCP client and multithreaded server | - | - | [Python](Python/3rd-Year/11_tcp_socket.py) |
 | 12 | OS: producer-consumer with threads and semaphores | - | - | [Python](Python/3rd-Year/12_threads_and_semaphore.py) |
+| 13 | OS: Priority scheduling | [C](C/3rd-Year/13_priority_scheduling.c) | [C++](CPP/3rd-Year/13_priority_scheduling.cpp) | [Python](Python/3rd-Year/13_priority_scheduling.py) |
+| 14 | OS: SRTF (preemptive SJF) scheduling | [C](C/3rd-Year/14_srtf_scheduling.c) | [C++](CPP/3rd-Year/14_srtf_scheduling.cpp) | [Python](Python/3rd-Year/14_srtf_scheduling.py) |
+| 15 | OS: Optimal page replacement | [C](C/3rd-Year/15_optimal_page_replacement.c) | [C++](CPP/3rd-Year/15_optimal_page_replacement.cpp) | [Python](Python/3rd-Year/15_optimal_page_replacement.py) |
+| 16 | DBMS: Transactions (COMMIT and ROLLBACK) | - | - | [Python](Python/3rd-Year/16_transactions.py) |
+| 17 | DBMS: Normalisation (1NF, 2NF, 3NF) | - | - | [Python](Python/3rd-Year/17_normalisation.py) |
 
 <a id="4th-year"></a>
 
@@ -214,21 +233,23 @@ Not in the MAKAUT syllabus. These topics are different for each language, becaus
 
 Not in the MAKAUT syllabus as lab programs. These problem-solving patterns are common in placement tests and interviews.
 
-| No. | Program | C | C++ | Python |
-|---|---|---|---|---|
-| 01 | Two pointers: pair with a given sum | [C](C/Extra/Interview-DSA/01_two_pointers.c) | [C++](CPP/Extra/Interview-DSA/01_two_pointers.cpp) | [Python](Python/Extra/Interview-DSA/01_two_pointers.py) |
-| 02 | Sliding window: longest substring without repeating letters | [C](C/Extra/Interview-DSA/02_longest_substring.c) | [C++](CPP/Extra/Interview-DSA/02_longest_substring.cpp) | [Python](Python/Extra/Interview-DSA/02_longest_substring.py) |
-| 03 | Prefix sum: fast range sum | [C](C/Extra/Interview-DSA/03_prefix_sum.c) | [C++](CPP/Extra/Interview-DSA/03_prefix_sum.cpp) | [Python](Python/Extra/Interview-DSA/03_prefix_sum.py) |
-| 04 | Maximum subarray sum (Kadane) | [C](C/Extra/Interview-DSA/04_kadane.c) | [C++](CPP/Extra/Interview-DSA/04_kadane.cpp) | [Python](Python/Extra/Interview-DSA/04_kadane.py) |
-| 05 | First and last position using binary search | [C](C/Extra/Interview-DSA/05_first_and_last.c) | [C++](CPP/Extra/Interview-DSA/05_first_and_last.cpp) | [Python](Python/Extra/Interview-DSA/05_first_and_last.py) |
-| 06 | Valid brackets using a stack | [C](C/Extra/Interview-DSA/06_valid_brackets.c) | [C++](CPP/Extra/Interview-DSA/06_valid_brackets.cpp) | [Python](Python/Extra/Interview-DSA/06_valid_brackets.py) |
-| 07 | Next greater element using a stack | [C](C/Extra/Interview-DSA/07_next_greater.c) | [C++](CPP/Extra/Interview-DSA/07_next_greater.cpp) | [Python](Python/Extra/Interview-DSA/07_next_greater.py) |
-| 08 | Detect a cycle in a linked list (Floyd) | [C](C/Extra/Interview-DSA/08_list_cycle.c) | [C++](CPP/Extra/Interview-DSA/08_list_cycle.cpp) | [Python](Python/Extra/Interview-DSA/08_list_cycle.py) |
-| 09 | Subsets and permutations (recursion) | [C](C/Extra/Interview-DSA/09_subsets_permutations.c) | [C++](CPP/Extra/Interview-DSA/09_subsets_permutations.cpp) | [Python](Python/Extra/Interview-DSA/09_subsets_permutations.py) |
-| 10 | Coin change: fewest coins (DP) | [C](C/Extra/Interview-DSA/10_coin_change.c) | [C++](CPP/Extra/Interview-DSA/10_coin_change.cpp) | [Python](Python/Extra/Interview-DSA/10_coin_change.py) |
-| 11 | Longest common subsequence (DP) | [C](C/Extra/Interview-DSA/11_common_subsequence.c) | [C++](CPP/Extra/Interview-DSA/11_common_subsequence.cpp) | [Python](Python/Extra/Interview-DSA/11_common_subsequence.py) |
-| 12 | Trie (prefix tree) | [C](C/Extra/Interview-DSA/12_trie.c) | [C++](CPP/Extra/Interview-DSA/12_trie.cpp) | [Python](Python/Extra/Interview-DSA/12_trie.py) |
-| 13 | Number of islands (DFS on a grid) | [C](C/Extra/Interview-DSA/13_number_of_islands.c) | [C++](CPP/Extra/Interview-DSA/13_number_of_islands.cpp) | [Python](Python/Extra/Interview-DSA/13_number_of_islands.py) |
+| No. | Program | C | C++ | Python | LeetCode practice |
+|---|---|---|---|---|---|
+| 01 | Two pointers: pair with a given sum | [C](C/Extra/Interview-DSA/01_two_pointers.c) | [C++](CPP/Extra/Interview-DSA/01_two_pointers.cpp) | [Python](Python/Extra/Interview-DSA/01_two_pointers.py) | [167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
+| 02 | Sliding window: longest substring without repeating letters | [C](C/Extra/Interview-DSA/02_longest_substring.c) | [C++](CPP/Extra/Interview-DSA/02_longest_substring.cpp) | [Python](Python/Extra/Interview-DSA/02_longest_substring.py) | [3](https://leetcode.com/problems/longest-substring-without-repeating-characters/) |
+| 03 | Prefix sum: fast range sum | [C](C/Extra/Interview-DSA/03_prefix_sum.c) | [C++](CPP/Extra/Interview-DSA/03_prefix_sum.cpp) | [Python](Python/Extra/Interview-DSA/03_prefix_sum.py) | [303](https://leetcode.com/problems/range-sum-query-immutable/) |
+| 04 | Maximum subarray sum (Kadane) | [C](C/Extra/Interview-DSA/04_kadane.c) | [C++](CPP/Extra/Interview-DSA/04_kadane.cpp) | [Python](Python/Extra/Interview-DSA/04_kadane.py) | [53](https://leetcode.com/problems/maximum-subarray/) |
+| 05 | First and last position using binary search | [C](C/Extra/Interview-DSA/05_first_and_last.c) | [C++](CPP/Extra/Interview-DSA/05_first_and_last.cpp) | [Python](Python/Extra/Interview-DSA/05_first_and_last.py) | [34](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
+| 06 | Valid brackets using a stack | [C](C/Extra/Interview-DSA/06_valid_brackets.c) | [C++](CPP/Extra/Interview-DSA/06_valid_brackets.cpp) | [Python](Python/Extra/Interview-DSA/06_valid_brackets.py) | [20](https://leetcode.com/problems/valid-parentheses/) |
+| 07 | Next greater element using a stack | [C](C/Extra/Interview-DSA/07_next_greater.c) | [C++](CPP/Extra/Interview-DSA/07_next_greater.cpp) | [Python](Python/Extra/Interview-DSA/07_next_greater.py) | [496](https://leetcode.com/problems/next-greater-element-i/) |
+| 08 | Detect a cycle in a linked list (Floyd) | [C](C/Extra/Interview-DSA/08_list_cycle.c) | [C++](CPP/Extra/Interview-DSA/08_list_cycle.cpp) | [Python](Python/Extra/Interview-DSA/08_list_cycle.py) | [142](https://leetcode.com/problems/linked-list-cycle-ii/) |
+| 09 | Subsets and permutations (recursion) | [C](C/Extra/Interview-DSA/09_subsets_permutations.c) | [C++](CPP/Extra/Interview-DSA/09_subsets_permutations.cpp) | [Python](Python/Extra/Interview-DSA/09_subsets_permutations.py) | [78](https://leetcode.com/problems/subsets/), [46](https://leetcode.com/problems/permutations/) |
+| 10 | Coin change: fewest coins (DP) | [C](C/Extra/Interview-DSA/10_coin_change.c) | [C++](CPP/Extra/Interview-DSA/10_coin_change.cpp) | [Python](Python/Extra/Interview-DSA/10_coin_change.py) | [322](https://leetcode.com/problems/coin-change/) |
+| 11 | Longest common subsequence (DP) | [C](C/Extra/Interview-DSA/11_common_subsequence.c) | [C++](CPP/Extra/Interview-DSA/11_common_subsequence.cpp) | [Python](Python/Extra/Interview-DSA/11_common_subsequence.py) | [1143](https://leetcode.com/problems/longest-common-subsequence/) |
+| 12 | Trie (prefix tree) | [C](C/Extra/Interview-DSA/12_trie.c) | [C++](CPP/Extra/Interview-DSA/12_trie.cpp) | [Python](Python/Extra/Interview-DSA/12_trie.py) | [208](https://leetcode.com/problems/implement-trie-prefix-tree/) |
+| 13 | Number of islands (DFS on a grid) | [C](C/Extra/Interview-DSA/13_number_of_islands.c) | [C++](CPP/Extra/Interview-DSA/13_number_of_islands.cpp) | [Python](Python/Extra/Interview-DSA/13_number_of_islands.py) | [200](https://leetcode.com/problems/number-of-islands/) |
+| 14 | KMP string matching | [C](C/Extra/Interview-DSA/14_kmp.c) | [C++](CPP/Extra/Interview-DSA/14_kmp.cpp) | [Python](Python/Extra/Interview-DSA/14_kmp.py) | [28](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
+| 15 | Union-Find (disjoint sets) | [C](C/Extra/Interview-DSA/15_union_find.c) | [C++](CPP/Extra/Interview-DSA/15_union_find.cpp) | [Python](Python/Extra/Interview-DSA/15_union_find.py) | [547](https://leetcode.com/problems/number-of-provinces/) |
 
 ## About the syllabus
 
@@ -236,4 +257,6 @@ The four year folders follow the MAKAUT B.Tech CSE syllabus (from session 2018-1
 
 Not included: shell scripting and Linux process programs (`fork`, signals), Java and R programs, and hardware labs.
 
-`Old-C-Code` has the original practice files. Their programs are now cleaned up in `C/1st-Year`.
+## Licence
+
+[MIT](LICENSE): you can use, change and share this code. Please keep the copyright notice.

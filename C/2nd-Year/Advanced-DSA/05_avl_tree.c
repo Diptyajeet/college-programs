@@ -87,6 +87,15 @@ void preorder(struct Node *root)
     preorder(root->right);
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(struct Node *root)
+{
+    if (root == NULL) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    free(root);
+}
+
 int main()
 {
     int values[] = {10, 20, 30, 40, 50, 25};
@@ -98,6 +107,7 @@ int main()
     preorder(root);
     printf("\nRoot = %d, Height = %d\n", root->data, root->height);
     printf("(A normal BST would have height 5)\n");
+    free_tree(root);                // give the memory back
     return 0;
 }
 

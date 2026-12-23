@@ -33,9 +33,10 @@ int main()
 {
     try
     {
-        cout << "10 / 4 = " << divide(10, 4) << endl;
-        cout << "10 / 0 = " << divide(10, 0) << endl;
-        cout << "This line never runs" << endl;
+        double answer = divide(10, 4);
+        cout << "10 / 4 = " << answer << endl;
+        answer = divide(10, 0);             // throws: jumps to catch from here
+        cout << "10 / 0 = " << answer << " (this line never runs)" << endl;
     }
     catch (const invalid_argument &e)       // catch by reference
     {

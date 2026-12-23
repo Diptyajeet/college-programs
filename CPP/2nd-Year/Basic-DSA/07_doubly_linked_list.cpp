@@ -18,6 +18,16 @@ class DoublyList
     Node *head = nullptr, *tail = nullptr;
 
 public:
+    ~DoublyList()                   // destructor: frees all nodes at the end
+    {
+        while (head != nullptr)
+        {
+            Node *next = head->next;    // save it before delete
+            delete head;
+            head = next;
+        }
+    }
+
     void insert_end(int data)
     {
         Node *node = new Node{data, tail, nullptr}; // old last node is before it

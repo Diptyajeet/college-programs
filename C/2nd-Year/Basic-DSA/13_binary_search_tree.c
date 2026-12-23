@@ -71,6 +71,15 @@ void inorder(struct Node *root)
     inorder(root->right);
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(struct Node *root)
+{
+    if (root == NULL) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    free(root);
+}
+
 int main()
 {
     int values[] = {50, 30, 70, 20, 40, 60, 80};
@@ -86,6 +95,7 @@ int main()
     printf("\nAfter deleting 50: ");
     inorder(root);
     printf("\n");
+    free_tree(root);                // give the memory back
     return 0;
 }
 

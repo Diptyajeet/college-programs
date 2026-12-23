@@ -57,6 +57,15 @@ void inorder_stack(Node *root)
     }
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(Node *root)
+{
+    if (!root) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    delete root;
+}
+
 int main()
 {
     /*       1
@@ -75,6 +84,7 @@ int main()
     cout << "\nInorder without recursion: ";
     inorder_stack(root);
     cout << endl;
+    free_tree(root);                // give the memory back
     return 0;
 }
 

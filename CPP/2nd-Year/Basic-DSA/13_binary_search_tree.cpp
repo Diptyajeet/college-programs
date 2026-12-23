@@ -66,6 +66,15 @@ void inorder(Node *root)
     inorder(root->right);
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(Node *root)
+{
+    if (!root) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    delete root;
+}
+
 int main()
 {
     Node *root = nullptr;
@@ -80,6 +89,7 @@ int main()
     cout << "\nAfter deleting 50: ";
     inorder(root);
     cout << endl;
+    free_tree(root);                // give the memory back
     return 0;
 }
 

@@ -64,6 +64,15 @@ void inorder_stack(struct Node *root)
     }
 }
 
+// Children first, then the node itself (postorder)
+void free_tree(struct Node *root)
+{
+    if (root == NULL) return;
+    free_tree(root->left);
+    free_tree(root->right);
+    free(root);
+}
+
 int main()
 {
     /*       1
@@ -84,6 +93,7 @@ int main()
     printf("\nInorder without recursion: ");
     inorder_stack(root);
     printf("\n");
+    free_tree(root);                // give the memory back
     return 0;
 }
 

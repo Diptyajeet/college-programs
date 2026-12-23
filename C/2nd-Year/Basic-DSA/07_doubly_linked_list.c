@@ -54,6 +54,17 @@ void display()
     printf("\n");
 }
 
+void free_list()
+{
+    while (head != NULL)
+    {
+        struct Node *next = head->next;     // save it before free
+        free(head);
+        head = next;
+    }
+    tail = NULL;
+}
+
 int main()
 {
     insert_end(10);
@@ -63,6 +74,7 @@ int main()
     printf("Delete 20\n");
     delete_value(20);
     display();
+    free_list();                    // give the memory back
     return 0;
 }
 

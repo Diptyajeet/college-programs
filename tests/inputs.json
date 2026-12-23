@@ -1,0 +1,19 @@
+{
+  "1st-Year/01_basics": ["192"],
+  "1st-Year/02_area_and_volume": ["5 3", "7 10"],
+  "1st-Year/03_simple_interest": ["1000 5 2"],
+  "1st-Year/04_celsius_to_fahrenheit": ["45"],
+  "1st-Year/05_pass_fail_and_grade": ["78 85 91"],
+  "1st-Year/06_income_tax": ["1200000"],
+  "1st-Year/07_leap_year": ["2024"],
+  "1st-Year/08_character_case": ["g"],
+  "1st-Year/09_greatest_of_four": ["12 45 7 30"],
+  "1st-Year/10_multiplication_table": ["7"],
+  "1st-Year/11_sum_and_factorial": ["5"],
+  "1st-Year/12_prime_check": ["29"],
+  "1st-Year/13_star_patterns": ["4"],
+  "1st-Year/14_functions_and_recursion": ["7"],
+  "1st-Year/18_strings": ["madam"],
+  "2nd-Year/Basic-DSA/02_searching": ["23"],
+  "Extra/Language-Skills/09_safe_input": ["12abc", "42"]
+}
