@@ -257,4 +257,6 @@ The four year folders follow the MAKAUT B.Tech CSE syllabus (from session 2018-1
 
 Not included: shell scripting and Linux process programs (`fork`, signals), Java and R programs, and hardware labs.
 
-`Old-C-Code` has the original practice files. Their programs are now cleaned up in `C/1st-Year`.
+## Licence
+
+[MIT](LICENSE): you can use, change and share this code. Please keep the copyright notice.
