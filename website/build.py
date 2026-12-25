@@ -23,8 +23,14 @@ SECTIONS = [
     ("3rd-Year", "3rd Year: OS, CN, DBMS"),
     ("4th-Year", "4th Year: ML, Crypto, NLP"),
     ("Extra/Language-Skills", "Extra: Language Skills"),
-    ("Extra/Interview-DSA", "Extra: Interview DSA"),
+    ("Extra/Interview-DSA/Basic", "Extra: Interview DSA, Basic"),
+    ("Extra/Interview-DSA/Advanced", "Extra: Interview DSA, Advanced"),
 ]
+# Both levels are in one folder. These numbers are the advanced ones
+INTERVIEW = "Extra/Interview-DSA"
+INTERVIEW_ADVANCED = {*range(9, 16), *range(26, 36)}
+FOLDERS = ["1st-Year", "2nd-Year/Basic-DSA", "2nd-Year/Advanced-DSA", "3rd-Year", "4th-Year",
+           "Extra/Language-Skills", INTERVIEW]
 LANGUAGES = {"C": ".c", "CPP": ".cpp", "Python": ".py"}
 
 # The online compiler does not allow network sockets
@@ -51,6 +57,12 @@ MORE_INPUTS = {
     "2nd-Year/Basic-DSA/02_searching": [["2"], ["100"]],
     "Extra/Language-Skills/09_safe_input": [["abc", "-7"], ["99999999999", "5"]],
 }
+
+
+def section_of(folder, number):
+    if folder != INTERVIEW:
+        return folder
+    return folder + ("/Advanced" if number in INTERVIEW_ADVANCED else "/Basic")
 
 
 def split_file(path):
@@ -101,13 +113,13 @@ def main():
         sys.exit(f"MORE_INPUTS and tests/inputs.json differ: {set(MORE_INPUTS) ^ set(INPUTS)}")
 
     programs, jobs = {}, []
-    for section, _ in SECTIONS:
+    for part in FOLDERS:
         for folder, suffix in LANGUAGES.items():
-            for path in sorted((ROOT / folder / section).glob("*" + suffix)):
-                key = f"{section}/{path.stem}"
+            for path in sorted((ROOT / folder / part).glob("*" + suffix)):
+                key = f"{part}/{path.stem}"
                 fields, code = split_file(path)
                 program = programs.setdefault(key, {
-                    "id": key, "section": section, "number": path.stem[:2], "languages": {}})
+                    "id": key, "section": section_of(part, int(path.stem[:2])), "number": path.stem[:2], "languages": {}})
                 typed = INPUTS.get(key, [])
                 version = {
                     "title": fields["Program"], "idea": fields["Idea"],
