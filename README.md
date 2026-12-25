@@ -238,6 +238,8 @@ Not in the MAKAUT syllabus. These topics are different for each language, becaus
 
 Not in the MAKAUT syllabus as lab programs. These problem-solving patterns are common in placement tests and interviews.
 
+### Basic
+
 | No. | Program | C | C++ | Python | LeetCode practice |
 |---|---|---|---|---|---|
 | 01 | Two pointers: pair with a given sum | [C](C/Extra/Interview-DSA/01_two_pointers.c) | [C++](CPP/Extra/Interview-DSA/01_two_pointers.cpp) | [Python](Python/Extra/Interview-DSA/01_two_pointers.py) | [167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
@@ -248,6 +250,21 @@ Not in the MAKAUT syllabus as lab programs. These problem-solving patterns are c
 | 06 | Valid brackets using a stack | [C](C/Extra/Interview-DSA/06_valid_brackets.c) | [C++](CPP/Extra/Interview-DSA/06_valid_brackets.cpp) | [Python](Python/Extra/Interview-DSA/06_valid_brackets.py) | [20](https://leetcode.com/problems/valid-parentheses/) |
 | 07 | Next greater element using a stack | [C](C/Extra/Interview-DSA/07_next_greater.c) | [C++](CPP/Extra/Interview-DSA/07_next_greater.cpp) | [Python](Python/Extra/Interview-DSA/07_next_greater.py) | [496](https://leetcode.com/problems/next-greater-element-i/) |
 | 08 | Detect a cycle in a linked list (Floyd) | [C](C/Extra/Interview-DSA/08_list_cycle.c) | [C++](CPP/Extra/Interview-DSA/08_list_cycle.cpp) | [Python](Python/Extra/Interview-DSA/08_list_cycle.py) | [142](https://leetcode.com/problems/linked-list-cycle-ii/) |
+| 16 | Two sum using a hash table | [C](C/Extra/Interview-DSA/16_two_sum.c) | [C++](CPP/Extra/Interview-DSA/16_two_sum.cpp) | [Python](Python/Extra/Interview-DSA/16_two_sum.py) | [1](https://leetcode.com/problems/two-sum/) |
+| 17 | Check if two words are anagrams | [C](C/Extra/Interview-DSA/17_anagram.c) | [C++](CPP/Extra/Interview-DSA/17_anagram.cpp) | [Python](Python/Extra/Interview-DSA/17_anagram.py) | [242](https://leetcode.com/problems/valid-anagram/) |
+| 18 | Majority element (Boyer-Moore voting) | [C](C/Extra/Interview-DSA/18_majority_element.c) | [C++](CPP/Extra/Interview-DSA/18_majority_element.cpp) | [Python](Python/Extra/Interview-DSA/18_majority_element.py) | [169](https://leetcode.com/problems/majority-element/) |
+| 19 | Rotate an array to the right by k | [C](C/Extra/Interview-DSA/19_rotate_array.c) | [C++](CPP/Extra/Interview-DSA/19_rotate_array.cpp) | [Python](Python/Extra/Interview-DSA/19_rotate_array.py) | [189](https://leetcode.com/problems/rotate-array/) |
+| 20 | Best time to buy and sell a stock | [C](C/Extra/Interview-DSA/20_stock_profit.c) | [C++](CPP/Extra/Interview-DSA/20_stock_profit.cpp) | [Python](Python/Extra/Interview-DSA/20_stock_profit.py) | [121](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
+| 21 | Merge two sorted linked lists | [C](C/Extra/Interview-DSA/21_merge_sorted_lists.c) | [C++](CPP/Extra/Interview-DSA/21_merge_sorted_lists.cpp) | [Python](Python/Extra/Interview-DSA/21_merge_sorted_lists.py) | [21](https://leetcode.com/problems/merge-two-sorted-lists/) |
+| 22 | Middle and k-th node from the end of a linked list | [C](C/Extra/Interview-DSA/22_middle_of_list.c) | [C++](CPP/Extra/Interview-DSA/22_middle_of_list.cpp) | [Python](Python/Extra/Interview-DSA/22_middle_of_list.py) | [876](https://leetcode.com/problems/middle-of-the-linked-list/) |
+| 23 | Stack that also gives the minimum | [C](C/Extra/Interview-DSA/23_min_stack.c) | [C++](CPP/Extra/Interview-DSA/23_min_stack.cpp) | [Python](Python/Extra/Interview-DSA/23_min_stack.py) | [155](https://leetcode.com/problems/min-stack/) |
+| 24 | Height and diameter of a binary tree | [C](C/Extra/Interview-DSA/24_tree_diameter.c) | [C++](CPP/Extra/Interview-DSA/24_tree_diameter.cpp) | [Python](Python/Extra/Interview-DSA/24_tree_diameter.py) | [543](https://leetcode.com/problems/diameter-of-binary-tree/) |
+| 25 | House robber: biggest sum without neighbours (DP) | [C](C/Extra/Interview-DSA/25_house_robber.c) | [C++](CPP/Extra/Interview-DSA/25_house_robber.cpp) | [Python](Python/Extra/Interview-DSA/25_house_robber.py) | [198](https://leetcode.com/problems/house-robber/) |
+
+### Advanced
+
+| No. | Program | C | C++ | Python | LeetCode practice |
+|---|---|---|---|---|---|
 | 09 | Subsets and permutations (recursion) | [C](C/Extra/Interview-DSA/09_subsets_permutations.c) | [C++](CPP/Extra/Interview-DSA/09_subsets_permutations.cpp) | [Python](Python/Extra/Interview-DSA/09_subsets_permutations.py) | [78](https://leetcode.com/problems/subsets/), [46](https://leetcode.com/problems/permutations/) |
 | 10 | Coin change: fewest coins (DP) | [C](C/Extra/Interview-DSA/10_coin_change.c) | [C++](CPP/Extra/Interview-DSA/10_coin_change.cpp) | [Python](Python/Extra/Interview-DSA/10_coin_change.py) | [322](https://leetcode.com/problems/coin-change/) |
 | 11 | Longest common subsequence (DP) | [C](C/Extra/Interview-DSA/11_common_subsequence.c) | [C++](CPP/Extra/Interview-DSA/11_common_subsequence.cpp) | [Python](Python/Extra/Interview-DSA/11_common_subsequence.py) | [1143](https://leetcode.com/problems/longest-common-subsequence/) |
@@ -255,6 +272,16 @@ Not in the MAKAUT syllabus as lab programs. These problem-solving patterns are c
 | 13 | Number of islands (DFS on a grid) | [C](C/Extra/Interview-DSA/13_number_of_islands.c) | [C++](CPP/Extra/Interview-DSA/13_number_of_islands.cpp) | [Python](Python/Extra/Interview-DSA/13_number_of_islands.py) | [200](https://leetcode.com/problems/number-of-islands/) |
 | 14 | KMP string matching | [C](C/Extra/Interview-DSA/14_kmp.c) | [C++](CPP/Extra/Interview-DSA/14_kmp.cpp) | [Python](Python/Extra/Interview-DSA/14_kmp.py) | [28](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
 | 15 | Union-Find (disjoint sets) | [C](C/Extra/Interview-DSA/15_union_find.c) | [C++](CPP/Extra/Interview-DSA/15_union_find.cpp) | [Python](Python/Extra/Interview-DSA/15_union_find.py) | [547](https://leetcode.com/problems/number-of-provinces/) |
+| 26 | Merge overlapping intervals | [C](C/Extra/Interview-DSA/26_merge_intervals.c) | [C++](CPP/Extra/Interview-DSA/26_merge_intervals.cpp) | [Python](Python/Extra/Interview-DSA/26_merge_intervals.py) | [56](https://leetcode.com/problems/merge-intervals/) |
+| 27 | Binary search in a rotated sorted array | [C](C/Extra/Interview-DSA/27_rotated_search.c) | [C++](CPP/Extra/Interview-DSA/27_rotated_search.cpp) | [Python](Python/Extra/Interview-DSA/27_rotated_search.py) | [33](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
+| 28 | Maximum of every window using a deque | [C](C/Extra/Interview-DSA/28_sliding_window_maximum.c) | [C++](CPP/Extra/Interview-DSA/28_sliding_window_maximum.cpp) | [Python](Python/Extra/Interview-DSA/28_sliding_window_maximum.py) | [239](https://leetcode.com/problems/sliding-window-maximum/) |
+| 29 | K-th largest element using a heap | [C](C/Extra/Interview-DSA/29_kth_largest.c) | [C++](CPP/Extra/Interview-DSA/29_kth_largest.cpp) | [Python](Python/Extra/Interview-DSA/29_kth_largest.py) | [215](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
+| 30 | Largest rectangle in a histogram using a stack | [C](C/Extra/Interview-DSA/30_largest_rectangle.c) | [C++](CPP/Extra/Interview-DSA/30_largest_rectangle.cpp) | [Python](Python/Extra/Interview-DSA/30_largest_rectangle.py) | [84](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
+| 31 | Trapping rain water using two pointers | [C](C/Extra/Interview-DSA/31_trapping_rain_water.c) | [C++](CPP/Extra/Interview-DSA/31_trapping_rain_water.cpp) | [Python](Python/Extra/Interview-DSA/31_trapping_rain_water.py) | [42](https://leetcode.com/problems/trapping-rain-water/) |
+| 32 | Lowest common ancestor in a binary tree | [C](C/Extra/Interview-DSA/32_lowest_common_ancestor.c) | [C++](CPP/Extra/Interview-DSA/32_lowest_common_ancestor.cpp) | [Python](Python/Extra/Interview-DSA/32_lowest_common_ancestor.py) | [236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) |
+| 33 | Longest increasing subsequence using binary search | [C](C/Extra/Interview-DSA/33_increasing_subsequence.c) | [C++](CPP/Extra/Interview-DSA/33_increasing_subsequence.cpp) | [Python](Python/Extra/Interview-DSA/33_increasing_subsequence.py) | [300](https://leetcode.com/problems/longest-increasing-subsequence/) |
+| 34 | LRU cache: remove the least recently used item | [C](C/Extra/Interview-DSA/34_lru_cache.c) | [C++](CPP/Extra/Interview-DSA/34_lru_cache.cpp) | [Python](Python/Extra/Interview-DSA/34_lru_cache.py) | [146](https://leetcode.com/problems/lru-cache/) |
+| 35 | Word search in a grid (backtracking) | [C](C/Extra/Interview-DSA/35_word_search.c) | [C++](CPP/Extra/Interview-DSA/35_word_search.cpp) | [Python](Python/Extra/Interview-DSA/35_word_search.py) | [79](https://leetcode.com/problems/word-search/) |
 
 ## About the syllabus
 
